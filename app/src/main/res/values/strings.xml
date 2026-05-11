@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kashta-Kala</string>
+    <string name="detail_build_time">Estimated build time: %1$d days</string>
+    <string name="detail_difficulty">Difficulty: %1$s</string>
+    <string name="base_area_value">Base Area: %.2f sq ft</string>
+    <string name="volume_value">Volume: %.2f cu ft</string>
+    <string name="wood_type_value">Wood Type: %1$s</string>
+    <string name="wastage_value">Wastage (%1$d%%): %2$.2f sq ft</string>
+    <string name="total_material_value">%.2f sq ft</string>
+    <string name="material_total_value">Material Cost Total = Rs %.2f</string>
+    <string name="labour_total_value">Labour Cost Total = Rs %.2f</string>
+    <string name="grand_total_value">TOTAL ESTIMATE: Rs %.2f</string>
+    <string name="quote_item_type">%1$s - %2$s</string>
+    <string name="quote_item_parts">Material: Rs %1$.2f  Labour: Rs %2$.2f</string>
+    <string name="quote_total_value">TOTAL: Rs %.2f</string>
+    <string-array name="wood_types">
+        <item>Plywood</item>
+        <item>MDF</item>
+        <item>Solid Wood</item>
+        <item>Teak</item>
+    </string-array>
+</resources>

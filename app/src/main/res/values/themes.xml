@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KashtaKala" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/wood_brown</item>
+        <item name="colorPrimaryVariant">@color/wood_brown_dark</item>
+        <item name="colorSecondary">@color/amber_accent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/wood_brown_dark</item>
+        <item name="android:navigationBarColor">@color/card_surface</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

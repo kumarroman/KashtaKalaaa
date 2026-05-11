@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wood_brown">#5D4037</color>
+    <color name="wood_brown_dark">#3E2723</color>
+    <color name="amber_accent">#FF8F00</color>
+    <color name="warm_white">#FFF8F5</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="soft_amber">#FFF3E0</color>
+    <color name="text_primary">#2D201C</color>
+    <color name="text_secondary">#6D5F59</color>
+    <color name="heart_red">#E53935</color>
+</resources>

@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.kashtakala.app-mergeDebugResources-53:/layout/fragment_quote.xml",
+        "source": "com.kashtakala.app-main-56:/layout/fragment_quote.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-mergeDebugResources-53:/layout/item_furniture_card.xml",
+        "source": "com.kashtakala.app-main-56:/layout/item_furniture_card.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-mergeDebugResources-53:/layout/activity_main.xml",
+        "source": "com.kashtakala.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-mergeDebugResources-53:/layout/item_quote_history.xml",
+        "source": "com.kashtakala.app-main-56:/layout/item_quote_history.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-mergeDebugResources-53:/layout/fragment_catalog.xml",
+        "source": "com.kashtakala.app-main-56:/layout/fragment_catalog.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-mergeDebugResources-53:/layout/activity_furniture_detail.xml",
+        "source": "com.kashtakala.app-main-56:/layout/activity_furniture_detail.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-mergeDebugResources-53:/layout/item_portfolio_photo.xml",
+        "source": "com.kashtakala.app-main-56:/layout/item_portfolio_photo.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-mergeDebugResources-53:/layout/fragment_portfolio.xml",
+        "source": "com.kashtakala.app-main-56:/layout/fragment_portfolio.xml"
+    },
+    {
+        "merged": "com.kashtakala.app-mergeDebugResources-53:/layout/fragment_estimator.xml",
+        "source": "com.kashtakala.app-main-56:/layout/fragment_estimator.xml"
+    }
+]

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="wood_types">
+        <item>Plywood</item>
+        <item>MDF</item>
+        <item>Solid Wood</item>
+        <item>Teak</item>
+    </string-array>
+    <color name="amber_accent">#FF8F00</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="heart_red">#E53935</color>
+    <color name="soft_amber">#FFF3E0</color>
+    <color name="text_primary">#2D201C</color>
+    <color name="text_secondary">#6D5F59</color>
+    <color name="warm_white">#FFF8F5</color>
+    <color name="wood_brown">#5D4037</color>
+    <color name="wood_brown_dark">#3E2723</color>
+    <string name="app_name">Kashta-Kala</string>
+    <string name="base_area_value">Base Area: %.2f sq ft</string>
+    <string name="detail_build_time">Estimated build time: %1$d days</string>
+    <string name="detail_difficulty">Difficulty: %1$s</string>
+    <string name="grand_total_value">TOTAL ESTIMATE: Rs %.2f</string>
+    <string name="labour_total_value">Labour Cost Total = Rs %.2f</string>
+    <string name="material_total_value">Material Cost Total = Rs %.2f</string>
+    <string name="quote_item_parts">Material: Rs %1$.2f  Labour: Rs %2$.2f</string>
+    <string name="quote_item_type">%1$s - %2$s</string>
+    <string name="quote_total_value">TOTAL: Rs %.2f</string>
+    <string name="total_material_value">%.2f sq ft</string>
+    <string name="volume_value">Volume: %.2f cu ft</string>
+    <string name="wastage_value">Wastage (%1$d%%): %2$.2f sq ft</string>
+    <string name="wood_type_value">Wood Type: %1$s</string>
+    <style name="Theme.KashtaKala" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/wood_brown</item>
+        <item name="colorPrimaryVariant">@color/wood_brown_dark</item>
+        <item name="colorSecondary">@color/amber_accent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/wood_brown_dark</item>
+        <item name="android:navigationBarColor">@color/card_surface</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

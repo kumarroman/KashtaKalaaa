@@ -1,0 +1,4 @@
+-keep class com.kashtakala.app.data.db.entities.** { *; }
+-keep @androidx.room.Database class * { *; }
+-keep @androidx.room.Entity class * { *; }
+-keep @androidx.room.Dao class * { *; }
